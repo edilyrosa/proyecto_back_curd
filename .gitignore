@@ -1,0 +1,39 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Dependencias
+node_modules/
+jspm_packages/
+bower_components/
+web_modules/
+
+# Build y cachés
+build/
+dist/
+.rpt2_cache/
+.rts2_cache_cjs/
+.rts2_cache_es/
+.rts2_cache_umd/
+.npm
+.eslintcache
+
+# Carpetas de servidores sin estado
+.serverless/
+.fusebox/
+.dynamodb/
+
+# Archivos de configuración y versiones
+.lock-wscript
+.tsbuildinfo
+.vscode-test
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
+.yarn/install-state.gz
+.pnp.*
+.env
